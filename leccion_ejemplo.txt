@@ -1,0 +1,16 @@
+[LESSON]
+Much and many
+
+[CONSTRAINTS]
+Use "much" or "many". Do not use "a lot of".
+
+[VOCABULARY]
+Water : Agua
+Friend : Amigo / Amiga
+Coin : Moneda
+Rice : Arroz
+
+[SENTENCES]
+I have many friends. : Tengo muchos amigos.
+I don't drink much water. : No tomo mucha agua.
+How many coins do you have? : ¿Cuántas monedas tenés?
